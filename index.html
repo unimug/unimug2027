@@ -481,6 +481,37 @@
             background: var(--text-muted);
         }
 
+        /* ── Papers ── */
+        #papers + #schedule { border-top: 1px solid var(--border); }
+
+        .paper-list {
+            list-style: none;
+            display: grid;
+            gap: 14px;
+            padding: 0;
+            margin: 0;
+        }
+
+        .paper-item {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+            border-radius: 12px;
+            padding: 18px 24px;
+        }
+
+        .paper-title {
+            font-weight: 600;
+            color: var(--text);
+            line-height: 1.45;
+            margin-bottom: 6px;
+        }
+
+        .paper-authors {
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+        }
+
         /* ── Schedule ── */
         .schedule-wrapper {
             background: var(--card);
@@ -537,6 +568,11 @@
 
         .schedule-row.break-row .schedule-time { color: var(--text-muted); font-weight: 600; }
         .schedule-row.break-row .schedule-session { color: var(--text-muted); font-style: italic; font-weight: 400; }
+        .schedule-row.talk-row { background: #fcfcff; }
+        .schedule-row.talk-row .schedule-time { font-size: 0.85rem; color: var(--text-secondary); }
+        .schedule-row.talk-row .schedule-session { border-left: 3px solid var(--accent); }
+        .talk-title { font-weight: 500; font-size: 0.95rem; line-height: 1.45; }
+        .talk-authors { font-size: 0.85rem; font-weight: 400; color: var(--text-secondary); margin-top: 4px; }
 
         /* ── Speakers ── */
         #speakers { background: var(--card); }
@@ -970,6 +1006,7 @@
             <li><a href="#overview">Overview</a></li>
             <li><a href="#dates">Dates</a></li>
             <li><a href="#topics">Topics</a></li>
+            <li><a href="#papers">Papers</a></li>
             <li><a href="#schedule">Program</a></li>
             <li><a href="#speakers">Speakers</a></li>
             <li><a href="#organizers">Organizers</a></li>
@@ -1170,6 +1207,63 @@
     </div>
 </section>
 
+<!-- Papers -->
+<section id="papers">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-label">Papers</div>
+            <h2 class="section-title">Accepted Papers</h2>
+            <p class="section-desc">Congratulations to all authors of the accepted papers.</p>
+        </div>
+        <ol class="paper-list">
+            <li class="paper-item">
+                <div class="paper-title">ReFORM: Rewarding the Regeneration — Learning Corrective Feedback for Text-to-Image Models</div>
+                <div class="paper-authors">Jason Yan, Timothy Greer, Trisha Funtanilla, Nina Mitra Khosrowsalafi, Amina Shabbeer</div>
+            </li>
+            <li class="paper-item">
+                <div class="paper-title">Evaluating AI-manipulated Video Detectors under Real-World Distribution Shifts</div>
+                <div class="paper-authors">Xiangrui Liu, Xinmiao Luan, Xinyuan Wang, Jacob Zhiyuan Fang, Chi-Yao Huang, Douglas C. Montgomery, Yanjie Fu, YZ Yang</div>
+            </li>
+            <li class="paper-item">
+                <div class="paper-title">What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories</div>
+                <div class="paper-authors">HaeJun Yoo, Myoung-Wan Koo, Du-Seong Chang</div>
+            </li>
+            <li class="paper-item">
+                <div class="paper-title">Supervised Initialization for Reinforcement Learning in Cross-Modal Video Summarization</div>
+                <div class="paper-authors">Alessia Intini, Lorenzo Vaiani, Paolo Garza, Luca Cagliero</div>
+            </li>
+            <li class="paper-item">
+                <div class="paper-title">Is the Synergy Above the Noise? Noise Floors for Understanding-Generation Claims in Unified Multimodal Models</div>
+                <div class="paper-authors">Hyunjun Yi, Bryan Bu, June Young Kim, Raiyan Mazhar</div>
+            </li>
+            <li class="paper-item">
+                <div class="paper-title">DramaStudio: Contract-Verified Novel-to-Screen Production of Long-Form Drama</div>
+                <div class="paper-authors">Xu Han, Ming Qi</div>
+            </li>
+            <li class="paper-item">
+                <div class="paper-title">From Correlation to Selection: Auditing Biological Plausibility Rewards for Animal Video Generation</div>
+                <div class="paper-authors">SUN MINGWEI</div>
+            </li>
+            <li class="paper-item">
+                <div class="paper-title">Scaling Perception, Not Just Models: Semantic-then-Spatial Grounding for Dense GUIs</div>
+                <div class="paper-authors">Shreyash Kawalkar, Yuan Ling, Shujing Dong, Xuxiang Wu, Nataraj Mocherla, Ayush Goyal</div>
+            </li>
+            <li class="paper-item">
+                <div class="paper-title">Recall Is an Understanding Problem: Story-Routed Entity Memory for Long-Form Video Generation</div>
+                <div class="paper-authors">Sounak Ghosh, Bharatesh Chakravarthi</div>
+            </li>
+            <li class="paper-item">
+                <div class="paper-title">Who Launched the Ball? Causal Attribution from a Frozen Video Generator</div>
+                <div class="paper-authors">Chimata Anudeep</div>
+            </li>
+            <li class="paper-item">
+                <div class="paper-title">The Action-Fidelity Cliff: What Compression Costs Interactive World Models</div>
+                <div class="paper-authors">Zhenjiang Mao, Siqi Dai</div>
+            </li>
+        </ol>
+    </div>
+</section>
+
 <!-- Schedule -->
 <section id="schedule">
     <div class="container">
@@ -1185,19 +1279,19 @@
             </div>
             <div class="schedule-row">
                 <div class="schedule-time">08:50 - 09:00</div>
-                <div class="schedule-session">Opening Remarks</div>
+                <div class="schedule-session">Opening Remarks - Manoj Aggarwal, Amazon</div>
             </div>
             <div class="schedule-row">
                 <div class="schedule-time">09:00 - 09:30</div>
-                <div class="schedule-session">Keynote Talk 1</div>
+                <div class="schedule-session">Keynote Talk 1 - Hengshuang Zhao, The University of Hong Kong</div>
             </div>
             <div class="schedule-row">
                 <div class="schedule-time">09:30 - 10:00</div>
-                <div class="schedule-session">Keynote Talk 2</div>
+                <div class="schedule-session">Keynote Talk 2 - Mike Zheng Shou, National University of Singapore</div>
             </div>
             <div class="schedule-row">
                 <div class="schedule-time">10:00 - 10:30</div>
-                <div class="schedule-session">Keynote Talk 3</div>
+                <div class="schedule-session">Keynote Talk 3 - Rogerio Feris, IBM & MIT</div>
             </div>
             <div class="schedule-row break-row">
                 <div class="schedule-time">10:30 - 10:50</div>
@@ -1209,7 +1303,7 @@
             </div>
             <div class="schedule-row">
                 <div class="schedule-time">11:20 - 11:50</div>
-                <div class="schedule-session">Keynote Talk 5</div>
+                <div class="schedule-session">Keynote Talk 5 - Yale Song and Yiwen Song, Google</div>
             </div>
             <div class="schedule-row break-row">
                 <div class="schedule-time">11:50 - 13:00</div>
@@ -1224,23 +1318,72 @@
                 <div class="schedule-session">Keynote Talk 7</div>
             </div>
             <div class="schedule-row">
-                <div class="schedule-time">14:00 - 15:00</div>
+                <div class="schedule-time">14:00 - 15:10</div>
                 <div class="schedule-session">Lightning Talks</div>
             </div>
+            <div class="schedule-row talk-row">
+                <div class="schedule-time">14:00 - 14:10</div>
+                <div class="schedule-session">
+                    <div class="talk-title">ReFORM: Rewarding the Regeneration — Learning Corrective Feedback for Text-to-Image Models</div>
+                    <div class="talk-authors">Jason Yan, Timothy Greer, Trisha Funtanilla, Nina Mitra Khosrowsalafi, Amina Shabbeer</div>
+                </div>
+            </div>
+            <div class="schedule-row talk-row">
+                <div class="schedule-time">14:10 - 14:20</div>
+                <div class="schedule-session">
+                    <div class="talk-title">Evaluating AI-manipulated Video Detectors under Real-World Distribution Shifts</div>
+                    <div class="talk-authors">Xiangrui Liu, Xinmiao Luan, Xinyuan Wang, Jacob Zhiyuan Fang, Chi-Yao Huang, Douglas C. Montgomery, Yanjie Fu, YZ Yang</div>
+                </div>
+            </div>
+            <div class="schedule-row talk-row">
+                <div class="schedule-time">14:20 - 14:30</div>
+                <div class="schedule-session">
+                    <div class="talk-title">What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories</div>
+                    <div class="talk-authors">HaeJun Yoo, Myoung-Wan Koo, Du-Seong Chang</div>
+                </div>
+            </div>
+            <div class="schedule-row talk-row">
+                <div class="schedule-time">14:30 - 14:40</div>
+                <div class="schedule-session">
+                    <div class="talk-title">Supervised Initialization for Reinforcement Learning in Cross-Modal Video Summarization</div>
+                    <div class="talk-authors">Alessia Intini, Lorenzo Vaiani, Paolo Garza, Luca Cagliero</div>
+                </div>
+            </div>
+            <div class="schedule-row talk-row">
+                <div class="schedule-time">14:40 - 14:50</div>
+                <div class="schedule-session">
+                    <div class="talk-title">Recall Is an Understanding Problem: Story-Routed Entity Memory for Long-Form Video Generation</div>
+                    <div class="talk-authors">Sounak Ghosh, Bharatesh Chakravarthi</div>
+                </div>
+            </div>
+            <div class="schedule-row talk-row">
+                <div class="schedule-time">14:50 - 15:00</div>
+                <div class="schedule-session">
+                    <div class="talk-title">Scene Forensics: Film Knowledge for Video Understanding and Generation</div>
+                    <div class="talk-authors">Ruiqing Ma</div>
+                </div>
+            </div>
+            <div class="schedule-row talk-row">
+                <div class="schedule-time">15:00 - 15:10</div>
+                <div class="schedule-session">
+                    <div class="talk-title">Is the Synergy Above the Noise? Noise Floors for Understanding-Generation Claims in Unified Multimodal Models</div>
+                    <div class="talk-authors">Hyunjun Yi, Bryan Bu, June Young Kim, Raiyan Mazhar</div>
+                </div>
+            </div>
             <div class="schedule-row break-row">
-                <div class="schedule-time">15:00 - 15:20</div>
+                <div class="schedule-time">15:10 - 15:30</div>
                 <div class="schedule-session">Coffee Break</div>
             </div>
             <div class="schedule-row">
-                <div class="schedule-time">15:20 - 16:20</div>
-                <div class="schedule-session">Poster Session</div>
+                <div class="schedule-time">15:30 - 16:30</div>
+                <div class="schedule-session">Poster Session - All Accepted Papers</div>
             </div>
             <div class="schedule-row">
-                <div class="schedule-time">16:20 - 17:20</div>
+                <div class="schedule-time">16:30 - 17:30</div>
                 <div class="schedule-session">Panel Discussion</div>
             </div>
             <div class="schedule-row">
-                <div class="schedule-time">17:20 - 17:35</div>
+                <div class="schedule-time">17:30 - 17:45</div>
                 <div class="schedule-session">Awards &amp; Closing Remarks</div>
             </div>
         </div>
@@ -1261,13 +1404,13 @@
             <div class="speaker-card">
                 <div class="speaker-avatar academic">MS</div>
                 <div class="name"><a href="https://sites.google.com/view/showlab" target="_blank">Mike Zheng Shou</a></div>
-                <div class="affiliation">NUS</div>
+                <div class="affiliation">National University of Singapore</div>
                 <div class="note">Confirmed</div>
             </div>
             <div class="speaker-card">
                 <div class="speaker-avatar academic">HZ</div>
                 <div class="name"><a href="https://hszhao.github.io/" target="_blank">Hengshuang Zhao</a></div>
-                <div class="affiliation">HKU</div>
+                <div class="affiliation">The University of Hong Kong</div>
                 <div class="note">Confirmed</div>
             </div>
             <!-- <div class="speaker-card">
@@ -1291,7 +1434,7 @@
             <div class="speaker-card">
                 <div class="speaker-avatar academic">MB</div>
                 <div class="name"><a href="https://www.cs.unc.edu/~mbansal/" target="_blank">Mohit Bansal</a></div>
-                <div class="affiliation">UNC</div>
+                <div class="affiliation">The University of North Carolina at Chapel Hill</div>
                 <div class="note">Confirmed</div>
             </div>
         </div>
@@ -1313,7 +1456,7 @@
             <div class="speaker-card">
                 <div class="speaker-avatar industry">RF</div>
                 <div class="name"><a href="https://www.rogerioferis.org/" target="_blank">Rogerio Feris</a></div>
-                <div class="affiliation">IBM</div>
+                <div class="affiliation">IBM & MIT</div>
                 <div class="note">Confirmed</div>
             </div>
             <!-- <div class="speaker-card">
@@ -1331,6 +1474,12 @@
             <div class="speaker-card">
                 <div class="speaker-avatar industry">YS</div>
                 <div class="name"><a href="https://people.csail.mit.edu/yalesong/home/" target="_blank">Yale Song</a></div>
+                <div class="affiliation">Google</div>
+                <div class="note">Confirmed</div>
+            </div>
+            <div class="speaker-card">
+                <div class="speaker-avatar industry">YWS</div>
+                <div class="name"><a href="https://yiwen-song.github.io/" target="_blank">Yiwen Song</a></div>
                 <div class="affiliation">Google</div>
                 <div class="note">Confirmed</div>
             </div>
