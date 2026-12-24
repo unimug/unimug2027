@@ -583,6 +583,11 @@
         .schedule-row.talk-row .schedule-session { border-left: 3px solid var(--accent); }
         .talk-title { font-weight: 500; font-size: 0.95rem; line-height: 1.45; }
         .talk-authors { font-size: 0.85rem; font-weight: 400; color: var(--text-secondary); margin-top: 4px; }
+        .keynote-title { font-weight: 600; font-style: italic; color: var(--primary); margin-top: 4px; line-height: 1.45; }
+        .keynote-abstract { margin-top: 6px; font-size: 0.85rem; font-weight: 400; color: var(--text-secondary); }
+        .keynote-abstract summary { cursor: pointer; color: var(--accent); font-weight: 600; width: fit-content; }
+        .keynote-abstract p { margin-top: 8px; line-height: 1.6; max-width: 72ch; }
+        .keynote-abstract a { color: var(--accent); }
 
         /* ── Speakers ── */
         #speakers { background: var(--card); }
@@ -1312,7 +1317,14 @@
             </div>
             <div class="schedule-row">
                 <div class="schedule-time">10:00 - 10:30</div>
-                <div class="schedule-session">Keynote Talk 3 - Rogerio Feris, IBM & MIT</div>
+                <div class="schedule-session">
+                    <div>Keynote Talk 3 - Rogerio Feris, IBM &amp; MIT</div>
+                    <div class="keynote-title">Granite Multimodal Models: from Pixels to Prosody</div>
+                    <details class="keynote-abstract">
+                        <summary>Abstract</summary>
+                        <p>In this talk, I will present the Granite family of multimodal models for enterprise AI. These models are lightweight, fully open, and trained on curated data with full data disclosure, supporting responsible deployment. I will begin with Granite Vision, a vision-language model tailored to excel at visual document understanding. It was downloaded more than 4 million times within a year of its release. Next, I will show how we extended it to video and speech, building a unified model for simultaneous comprehension of multimodal video and generation of prosodic speech for sports AI commentary. Our work was deployed at the US Open and Wimbledon tennis tournaments to provide commentary for matches that would otherwise lack coverage. I will conclude by discussing our current research directions and future opportunities in this space.</p>
+                    </details>
+                </div>
             </div>
             <div class="schedule-row break-row">
                 <div class="schedule-time">10:30 - 10:50</div>
@@ -1324,7 +1336,14 @@
             </div>
             <div class="schedule-row">
                 <div class="schedule-time">11:20 - 11:50</div>
-                <div class="schedule-session">Keynote Talk 5 - Sunil Hadap, Amazon</div>
+                <div class="schedule-session">
+                    <div>Keynote Talk 5 - Sunil Hadap, Amazon</div>
+                    <div class="keynote-title">Borrow Skills, Own Control</div>
+                    <details class="keynote-abstract">
+                        <summary>Abstract</summary>
+                        <p>In this keynote I will describe how scientists and artists worked together to develop a creatives-in-the-loop workflow for Amazon&rsquo;s animated short film <em>Flicker</em>, revealing technical challenges and our solution behind the scene (<a href="https://press.aboutamazon.com/prime-video/2026/9/how-animated-short-flicker-came-to-life-at-the-crossroads-of-art-and-science" target="_blank" rel="noopener noreferrer">Amazon News article on Flicker</a>).</p>
+                    </details>
+                </div>
             </div>
             <div class="schedule-row break-row">
                 <div class="schedule-time">11:50 - 13:00</div>
@@ -1336,7 +1355,15 @@
             </div>
             <div class="schedule-row">
                 <div class="schedule-time">13:30 - 14:00</div>
-                <div class="schedule-session">Keynote Talk 7 - Alex Ma, Arizona State University</div>
+                <div class="schedule-session">
+                    <div>Keynote Talk 7 - Alex Ma, Arizona State University</div>
+                    <div class="keynote-title">Building Video AI on Filmmakers&rsquo; Terms: Scene Forensics for Understanding and Control</div>
+                    <details class="keynote-abstract">
+                        <summary>Abstract</summary>
+                        <p>In a film capstone class, I used material from a student crew&rsquo;s lookbook to demonstrate generative AI for previsualization. The discussion that followed revealed different understandings of what had been agreed to. It also raised a concern that peers might take the demonstration as a sign that the crew supported using AI on their film. Those concerns and my work with a2ru&rsquo;s Arts and AI Observatory shape two questions I bring to video AI researchers. Who gets to decide how creative work is used? What filmmaking knowledge should these systems help us carry forward? <em>Mad Max</em> frames the risk that our ability to produce moving images could outlast the practical knowledge of how to stage, light, and film them. Plato&rsquo;s Cave raises a related question about how much a convincing image can tell us about the conditions that produced it.</p>
+                        <p>I&rsquo;ll introduce Scene Forensics, a proposed framework for examining how shots could have been made and testing how changes in production choices affect what appears on screen. Its Observe &rarr; Model &rarr; Test workflow begins with a reference clip and available production records, compares plausible setups through virtual reconstruction, and uses measured reshoots where feasible to test predictions. A shot-level Technical Dossier records the evidence, assumptions, alternatives, and uncertainties behind each account. It also documents which uses of the source materials are authorized and where AI assisted the work. I&rsquo;ll invite critique of the framework and collaboration on building and evaluating video AI systems that give filmmakers control over choices such as camera placement, focal length, and blocking.</p>
+                    </details>
+                </div>
             </div>
             <div class="schedule-row">
                 <div class="schedule-time">14:00 - 15:00</div>
